@@ -67,8 +67,8 @@ After creating a commit, it only exists on your local machine. To push your loca
 
 ### Merging branches
 
-After creating feature on a new branch, to merge this branch with the new branch, you have to make a pull request. This can be done from the repositories page. Navigate to the pull requests tab and click *new pull request*. You should end up on [this page](https://github.com/mcgill-robotics/AUV-2023/compare). Now, you can select which branch you want to merge with which. Pull requests to the main branch require a review from at least one other member.
+After creating a feature on a new branch, to merge the new branch with the main branch, you have to make a pull request. This can be done from the repositories page. Navigate to the pull requests tab and click *new pull request*. You should end up on [this page](https://github.com/mcgill-robotics/AUV-2023/compare). Now, you can select which branches you want to merge. Pull requests to the main branch require a review from at least one other member.
 
 ## Exercise
 
-Checkout the `tutorial` branch and look at Anthony.txt in the root folder of the repository. In this file, I've said my name and my favourite robot. For this exercise, make a branch off of tutorial called tutorial-[your-name] and create your own txt file. You can write whatever you want in it. Feel free to also include your favourite robot. After creating this file, add it, commit it, push it, and open a pull request.
+Checkout the `tutorial` branch and look at Anthony.txt in the root folder of the repository. In this file, I've said my name and my favourite robot. For this exercise, make a branch off of tutorial called tutorial-[your-name] and create your own txt file. You can write whatever you want in it. Feel free to also include your favourite robot. After creating this file, add it, commit it, push it, and open a pull request. Set the pull request to merge with `tutorial`, not `noetic`.
