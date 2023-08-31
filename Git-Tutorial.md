@@ -19,7 +19,13 @@ Imagine Git as a time machine for your codebase – a sophisticated tool that le
 ### Cloning the repo
 
 Go to the home page of the repo on Github. Click the button highlighted in the green box in the diagram above. In the popup click *https* and copy the link. Open a terminal and navigate to the home directory. This can be done with the command ```cd ~```. Enter the command ```git clone [THE LINK]``` to copy to the code base to your machine. Run ```ls``` to verify that the cloning was successful. The AUV-2023 should be listed among the folders.
-
-
 ![ls](https://github.com/mcgill-robotics/AUV-2023/assets/57821698/6eeaa841-25a6-4cf4-9ca4-1741417488b1)
+### Basic git commands
+
+1. `git add [file]`: Stages a file for the next commit, marking it as ready to be saved.
+2. `git commit -m "message"`: Records the staged changes in a commit along with a descriptive message.
+3. `git status`: Shows the current status of your working directory, indicating changed files and staged files.
+4. `git log`: Displays a chronological list of commits, including their messages and unique identifiers.
+5. `git pull`: Fetches changes from a remote repository and integrates them into your local branch.
+6. `git push`: Sends your local commits to a remote repository, updating the shared version.
 
