@@ -71,4 +71,4 @@ After creating feature on a new branch, to merge this branch with the new branch
 
 ## Exercise
 
-In this exercise, you will create your own branch off of `tutorial`, add a file, commit it, push the branch, and pull request it
+Checkout the `tutorial` branch and look at Anthony.txt in the root folder of the repository. In this file, I've said my name and my favourite robot. For this exercise, make a branch off of tutorial called tutorial-[your-name] and create your own txt file. You can write whatever you want in it. Feel free to also include your favourite robot. After creating this file, add it, commit it, push it, and open a pull request.
