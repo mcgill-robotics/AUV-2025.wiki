@@ -50,3 +50,11 @@ To create a new branch, run `git checkout -b [branch-name]`. This will create a 
 In the example image above, `git status` tells me that I just create to files in the root directory of the repository: "example1.txt" and "example2.txt". Any changes that have not been committed will appear in red.
 
 ### Git Add
+
+`git add` is used to specify which changed files you want to commit. Following the example above, if I wanted to commit the new file "example1.txt", but not "example2.txt", I would run 'git add example1.txt`. Now running git status shows the following:
+![Screenshot from 2023-08-31 13-42-00](https://github.com/mcgill-robotics/AUV-2023/assets/57821698/10c6dd4b-60b7-4a79-970f-b4ecca3d2d45)
+Notice how "example1.txt" is now highlighted in green. This means that the changes to this file have been successfully added and are ready to be committed. Since we only added "exmaple1.txt" and not "example2.txt", it remains highlighted red meaning those changes have not been added, and will not be committed.
+
+Pro tip: When adding changes it's convenient to run git status, then copy the red text, and paste it in front of `git add`.
+
+### Git commit
