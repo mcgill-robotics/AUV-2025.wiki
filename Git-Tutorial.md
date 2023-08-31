@@ -63,4 +63,12 @@ After adding all the changes you want for the new commit, run `git commit -m "yo
 
 ### Git Push
 
-After creating a commit, it only exists on your local machine. To push your local changes to the remote server, run `git push`. Now when someone checks out your branch, it will have all the latest committed changes.
+After creating a commit, it only exists on your local machine. To push your local changes to the remote server, run `git push`. Now when someone checks out your branch, it will have all the latest committed changes. When pushing a new branch, a special command needs to be used. However, if you just run `git push`, git will tell you what to run.
+
+### Merging branches
+
+After creating feature on a new branch, to merge this branch with the new branch, you have to make a pull request. This can be done from the repositories page. Navigate to the pull requests tab and click *new pull request*. You should end up on [this page](https://github.com/mcgill-robotics/AUV-2023/compare). Now, you can select which branch you want to merge with which. Pull requests to the main branch require a review from at least one other member.
+
+## Exercise
+
+In this exercise, you will create your own branch off of `tutorial`, add a file, commit it, push the branch, and pull request it
