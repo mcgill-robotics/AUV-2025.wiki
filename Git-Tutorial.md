@@ -1,4 +1,4 @@
-## What is git:
+## What is git
 
 Git is a distributed version control system that enables developers to track and manage changes in their codebase over time. It allows for easy branching, merging, and collaboration among team members, while maintaining a detailed history of commits and snapshots of the project.
 
@@ -6,4 +6,20 @@ Imagine Git as a time machine for your codebase – a sophisticated tool that le
 
 ![branches](https://github.com/mcgill-robotics/AUV-2023/assets/57821698/e2b9b94e-11e0-4233-8eec-ab57abae4369)
 
+## Remote vs Local
+
+"Local" means the copy of your project on your computer, where you can work without the internet. "Remote" is the copy on a server, like GitHub. GitHub helps you collaborate and share your work with others. You use Git to sync your changes between your local and remote copies – pushing your changes to update the remote or pulling changes to update your local version.
+
+## Navigating Github
+
+![Front Page](https://github.com/mcgill-robotics/AUV-2023/assets/57821698/bf871966-c784-4558-aa17-7767ca52f267)
+
+## Basics of Git
+
+### Cloning the repo
+
+Go to the home page of the repo on Github. Click the button highlighted in the green box in the diagram above. In the popup click *https* and copy the link. Open a terminal and navigate to the home directory. This can be done with the command ```cd ~```. Enter the command ```git clone [THE LINK]``` to copy to the code base to your machine. Run ```ls``` to verify that the cloning was successful. The AUV-2023 should be listed among the folders.
+
+
+![ls](https://github.com/mcgill-robotics/AUV-2023/assets/57821698/6eeaa841-25a6-4cf4-9ca4-1741417488b1)
 
