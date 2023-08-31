@@ -20,7 +20,7 @@ Imagine Git as a time machine for your codebase – a sophisticated tool that le
 
 Go to the home page of the repo on Github. Click the button highlighted in the green box in the diagram above. In the popup click *https* and copy the link. Open a terminal and navigate to the home directory. This can be done with the command ```cd ~```. Enter the command ```git clone [THE LINK]``` to copy to the code base to your machine. Run ```ls``` to verify that the cloning was successful. The AUV-2023 should be listed among the folders.
 ![ls](https://github.com/mcgill-robotics/AUV-2023/assets/57821698/6eeaa841-25a6-4cf4-9ca4-1741417488b1)
-### Basic git commands
+## Basic git commands
 
 1. `git add [file]`: Stages a file for the next commit, marking it as ready to be saved.
 2. `git commit -m "message"`: Records the staged changes in a commit along with a descriptive message.
@@ -28,4 +28,25 @@ Go to the home page of the repo on Github. Click the button highlighted in the g
 4. `git log`: Displays a chronological list of commits, including their messages and unique identifiers.
 5. `git pull`: Fetches changes from a remote repository and integrates them into your local branch.
 6. `git push`: Sends your local commits to a remote repository, updating the shared version.
+7. `git checkout` [branch]: Switches to a different branch, updating your working directory to match that branch's state.
+8. `gut branch -r`: List all remote branches
 
+### Git Pull
+
+`git pull` grabs the latest changes from the remote servers and applies them to your local version. You should always run `git pull` before your start working to make sure you have the latest changes. If you forget to do this, you may have merge conflicts!
+
+### Git Checkout
+
+`git checkout [branch]` is used to change branches. Running this command will change your local file system to reflect the status of that branch. Any changes you make will be added on top of the branch you changed to.
+
+### Creating a Branch
+
+To create a new branch, run `git checkout -b [branch-name]`. This will create a branch off the current branch you are on. You can check your current branch with `git status`. This branch only exists on your local machine until you "push it" to the remote server.
+
+### Git Status
+
+`git status` is a super useful command used to show the current status of your local version of the git repository. It displays information such as the current branch, files that have been changed, and files that have been staged.
+![Screenshot from 2023-08-31 13-36-57](https://github.com/mcgill-robotics/AUV-2023/assets/57821698/13c86232-1529-4ae1-8e20-4b96311117e2)
+In the example image above, `git status` tells me that I just create to files in the root directory of the repository: "example1.txt" and "example2.txt". Any changes that have not been committed will appear in red.
+
+### Git Add
