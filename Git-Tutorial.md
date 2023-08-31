@@ -58,3 +58,9 @@ Notice how "example1.txt" is now highlighted in green. This means that the chang
 Pro tip: When adding changes it's convenient to run git status, then copy the red text, and paste it in front of `git add`.
 
 ### Git commit
+
+After adding all the changes you want for the new commit, run `git commit -m "your-message-here"`. This will create a commit with all the staged changes (the changes in green).
+
+### Git Push
+
+After creating a commit, it only exists on your local machine. To push your local changes to the remote server, run `git push`. Now when someone checks out your branch, it will have all the latest committed changes.
