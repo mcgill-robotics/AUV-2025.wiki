@@ -16,11 +16,7 @@
 
 ## Basics of Git
 
-### Cloning the repo
-
-Go to the home page of the repo on Github. Click the button highlighted in the green box in the diagram above. In the popup click *https* and copy the link. Open a terminal and navigate to the home directory. This can be done with the command ```cd ~```. Enter the command ```git clone [THE LINK]``` to copy to the code base to your machine. Run ```ls``` to verify that the cloning was successful. The AUV-2023 should be listed among the folders.
-![ls](https://github.com/mcgill-robotics/AUV-2023/assets/57821698/6eeaa841-25a6-4cf4-9ca4-1741417488b1)
-## Basic git commands
+### Basic git quick reference
 
 1. `git add [file]`: Stages a file for the next commit, marking it as ready to be saved.
 2. `git commit -m "message"`: Records the staged changes in a commit along with a descriptive message.
@@ -30,6 +26,12 @@ Go to the home page of the repo on Github. Click the button highlighted in the g
 6. `git push`: Sends your local commits to a remote repository, updating the shared version.
 7. `git checkout` [branch]: Switches to a different branch, updating your working directory to match that branch's state.
 8. `gut branch -r`: List all remote branches
+9. `git clone [repository_url]`: Creates a local copy of a remote repository on your computer.
+
+### Git Clone
+
+Go to the home page of the repo on Github. Click the button highlighted in the green box in the diagram above. In the popup click *https* and copy the link. Open a terminal and navigate to the home directory. This can be done with the command ```cd ~```. Enter the command ```git clone [THE LINK]``` to copy to the code base to your machine. Run ```ls``` to verify that the cloning was successful. The AUV-2023 should be listed among the folders.
+![ls](https://github.com/mcgill-robotics/AUV-2023/assets/57821698/6eeaa841-25a6-4cf4-9ca4-1741417488b1)
 
 ### Git Pull
 
