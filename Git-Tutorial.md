@@ -53,7 +53,7 @@ In the example image above, `git status` tells me that I just create to files in
 
 ### Git Add
 
-`git add` is used to specify which changed files you want to commit. Following the example above, if I wanted to commit the new file "example1.txt", but not "example2.txt", I would run 'git add example1.txt`. Now running git status shows the following:
+`git add` is used to specify which changed files you want to commit. Following the example above, if I wanted to commit the new file "example1.txt", but not "example2.txt", I would run `git add example1.txt`. Now running git status shows the following:
 ![Screenshot from 2023-08-31 13-42-00](https://github.com/mcgill-robotics/AUV-2023/assets/57821698/10c6dd4b-60b7-4a79-970f-b4ecca3d2d45)
 Notice how "example1.txt" is now highlighted in green. This means that the changes to this file have been successfully added and are ready to be committed. Since we only added "exmaple1.txt" and not "example2.txt", it remains highlighted red meaning those changes have not been added, and will not be committed.
 
