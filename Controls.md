@@ -9,8 +9,6 @@ The control system is tasked with listening to desired setpoint commands from th
 - [Launch Files](#launch-files)
 - [Configuration](#configuration)
 - [Dependencies](#dependencies)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Overview
 The controls package has 2 modes of operation: State mode and Superimposer mode. In either case, the control system runs an [action server](http://wiki.ros.org/actionlib) that listens to commands from an action client in the planner package. When the server receives a command, it is processed depending on the mode of operation.
@@ -40,9 +38,3 @@ If your package has configurable parameters, explain how to configure them. This
 
 ## Dependencies
 List any external dependencies or ROS packages that your package relies on. This will help users understand what needs to be installed for your package to work correctly.
-
-## Contributing
-Provide guidelines for others who want to contribute to the development of this package. This could include information on how to submit bug reports, feature requests, and pull requests.
-
-## License
-Specify the license under which your package is released. You can use a license badge here for clarity.
