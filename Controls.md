@@ -1,10 +1,9 @@
-# Package Name
+# Controls
 
-Brief description of the package and its purpose.
+The control system is tasked with listening to desired setpoint commands from the planner and continually producing an effort (force/torque) that is deemed most likely to guide the AUV towards the desired setpoint.
 
 ## Table of Contents
 - [Overview](#overview)
-- [Installation](#installation)
 - [Usage](#usage)
 - [Nodes](#nodes)
 - [Launch Files](#launch-files)
@@ -14,10 +13,12 @@ Brief description of the package and its purpose.
 - [License](#license)
 
 ## Overview
-Provide a brief overview of what the package does and its role within the ROS ecosystem. Explain its main features and how it fits into the broader project.
+The controls package has 2 modes of operation: State mode and Superimposer mode. In either case, the control system runs an [action server](http://wiki.ros.org/actionlib) that listens to commands from an action client in the planner package. When the server receives a command, it is processed depending on the mode of operation.
 
-## Installation
-Explain how to install this package as part of your ROS project. Include any specific instructions or dependencies required for successful installation.
+### State Mode
+When in state mode the control systems has 3 layers:
+1. State Server: The state server listens to state goals from the planner. State goals contain 4 optional degrees of freedom: x,y,z, and orientation. They are optional in the sense that not all DOFs need to be enabled. If a DOF is not enabled, then the control system makes no effort to adjust the AUV's pose in that DOF. For example, if the state server receives a state goal that only specifies a z position, the AUV will descend or ascend to the corresponding depth while not controlling its x and y position or orientation. After receiving a goal, the state server publishes setpoints to the PID nodes. It monitors the progress of the goal and informs the planner when the goal pose has been achieved and maintained for a certain period of time.
+2: PID nodes: There are 4 PID nodes: x,y,z and orientation. 
 
 ## Usage
 Provide instructions on how to use the package once it's installed. This could include how to import/use the package in your code, and any necessary configurations.
