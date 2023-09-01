@@ -73,4 +73,4 @@ After creating a feature on a new branch, to merge the new branch with the main 
 
 ## Exercise
 
-Checkout the `tutorial` branch and look at Anthony.txt in the root folder of the repository. In this file, I've said my name and my favourite robot. For this exercise, make a branch off of tutorial called tutorial-[your-name] and create your own txt file. You can write whatever you want in it. Feel free to also include your favourite robot. After creating this file, add it, commit it, push it, and open a pull request. Set the pull request to merge with `tutorial`, not `noetic`.
+Checkout the `tutorial-1-git` branch and look at Anthony.txt in the root folder of the repository. In this file, I've said my name and my favourite robot. For this exercise, make a branch off of tutorial called tutorial-1-[your-name] and create your own txt file. You can write whatever you want in it. Feel free to also include your favourite robot. After creating this file, add it, commit it, push it, and open a pull request. Set the pull request to merge with `tutorial-1-git`, not `noetic`.
