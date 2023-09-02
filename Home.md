@@ -1,5 +1,7 @@
 # Welcome to the AUV-2024 Software Wiki!
 
+## Navigate to any of the pages on the right to learn about specific aspects of the codebase.
+
 ## Team
 
 ### Returning Members:
@@ -14,9 +16,6 @@
 ### Project Managers:
 * Ben Hepditch
 * Elie Abdo
-
-
-## Navigate to any of the pages on the right to learn about specific aspects of the codebase.
 
 ## Section Descriptions:
 ### 1: Cheat sheets to remind you of the basics of Git, Bash, and ROS
