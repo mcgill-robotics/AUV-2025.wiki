@@ -1,6 +1,6 @@
 # Welcome to the AUV-2024 Software Wiki!
 
-## Navigate to any of the pages on the right to learn about specific aspects of the codebase.
+### Navigate to any of the pages on the right to learn about specific aspects of the codebase.
 
 ## Team
 
