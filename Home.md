@@ -10,16 +10,13 @@ Navigate to any of the pages on the right to learn about specific aspects of the
 
 
 ## Software Team
-
-#### Returning Members:
+#### Returning Members
 * Felipe Potenza
 * Ayoub Sabri
 * Avery Schamemeegmsamg
-
-#### Leads:
+#### Leads
 * Antoine Dangeard
 * Anthony Tan
-
-#### Project Managers:
+#### Project Managers
 * Ben Hepditch
 * Elie Abdo
