@@ -1,6 +1,4 @@
-# AUV-2024 Software Wiki
-
-### Welcome to the AUV-2024 Software Wiki!
+# Welcome to the AUV-2024 Software Wiki!
 
 ## Returning Members:
 * Felipe Potenza
