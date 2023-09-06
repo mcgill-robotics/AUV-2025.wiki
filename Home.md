@@ -22,18 +22,19 @@ Navigate to any of the pages on the right to learn about specific aspects of the
 * Avery Straumann
 
 ## October 2024 teaching schedule
-#### Setpmeber 30: Orientation Day
-#### October 3: First Software work session
-* High level overview presentation
-* Split into groups, help with dual boot/VM
-* Assign take home git tutorial
-#### October 17: Second work session
+#### September 30th: Orientation Day
+#### October 3rd: First Software work session
+* High level overview presentation (+ minimal ROS basics to understand)
+* Split into groups, help with environment setup (point them to Wiki Cheat Sheets for installation guide)
+* Assign take home git tutorial, Wiki reading
+#### October 17th: Second work session
 * Package organization deep dive lecture
-* Go over git and answer questions
+* Go over any questions on Git tutorial, Wiki, then help with installation problems
 * Assign take home ROS tutorial
-#### October 24: Third work session
-* Go over ROS tutorial and answer questions
+#### October 24th: Third work session
+* Go over ROS tutorial and answer any questions
 * Assign take home planner tutorial
-#### October 31: Fourth work session (maybe quick because Halloween?)
-* Go over planner tutorial and answer questions
+#### October 31st: Fourth work session (maybe quick because Halloween?)
+* Go over planner tutorial and answer any questions
 * Assign first tasks
+* GOAL: By halloween all members are set up and at least halfway through tutorials
