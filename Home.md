@@ -26,7 +26,14 @@ Navigate to any of the pages on the right to learn about specific aspects of the
 #### October 3: First Software work session
 * High level overview presentation
 * Split into groups, help with dual boot/VM
-* Give take home git tutorial
+* Assign take home git tutorial
 #### October 17: Second work session
 * Package organization deep dive lecture
-* Go over tutorial 1 and answer questions
+* Go over git and answer questions
+* Assign take home ROS tutorial
+#### October 24: Third work session
+* Go over ROS tutorial and answer questions
+* Assign take home planner tutorial
+#### October 31: Fourth work session (maybe quick because Halloween?)
+* Go over planner tutorial and answer questions
+* Assign first tasks
