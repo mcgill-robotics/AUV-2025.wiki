@@ -23,7 +23,7 @@ Navigate to any of the pages on the right to learn about specific aspects of the
 
 ## High Level Software Architecture
 ![system_architecture_auv drawio](https://github.com/mcgill-robotics/AUV-2024/assets/83185972/900457d4-4269-4269-b208-6a66bb34dda1)
-
+The organization of the most fundamental packages of the AUV software stack is described above. This is subject to change, but hopefully is helpful to understanding how all the packages work together to enable the AUV to compete in the RoboSub Competition.
 
 
 ## October 2024 teaching schedule
