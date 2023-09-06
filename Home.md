@@ -20,3 +20,9 @@ Navigate to any of the pages on the right to learn about specific aspects of the
 * Felipe Potenza
 * Ayoub Sabri
 * Avery Straumann
+
+## October 2024 teaching schedule
+### Setpmeber 30: Orientation Day
+### October 3: First Software work session
+* High level overview presentation
+* Split into groups, help with dual boot/VM
