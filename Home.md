@@ -21,6 +21,10 @@ Navigate to any of the pages on the right to learn about specific aspects of the
 * Ayoub Sabri
 * Avery Straumann
 
+## High Level
+![system_architecture_auv drawio](https://github.com/mcgill-robotics/AUV-2024/assets/83185972/8f23a0ea-6fee-4162-9beb-9ea34bd2bab5)
+
+
 ## October 2024 teaching schedule
 #### September 30th: Orientation Day
 #### October 3rd: First Software work session
