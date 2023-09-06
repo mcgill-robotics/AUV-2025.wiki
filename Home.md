@@ -21,7 +21,7 @@ Navigate to any of the pages on the right to learn about specific aspects of the
 * Ayoub Sabri
 * Avery Straumann
 
-## High Level
+## High Level Software Architecture
 ![system_architecture_auv drawio](https://github.com/mcgill-robotics/AUV-2024/assets/83185972/900457d4-4269-4269-b208-6a66bb34dda1)
 
 
