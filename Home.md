@@ -34,7 +34,7 @@ Navigate to any of the pages on the right to learn about specific aspects of the
 #### October 24th: Third work session
 * Go over ROS tutorial and answer any questions
 * Assign take home planner tutorial
-#### October 31st: Fourth work session (maybe quick because Halloween?)
+#### October 31st: Fourth work session (may be quick because Halloween?)
 * Go over planner tutorial and answer any questions
 * Assign first tasks
 * GOAL: By halloween all members are set up and at least halfway through tutorials
