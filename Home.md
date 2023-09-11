@@ -42,5 +42,4 @@ The organization of the most fundamental packages of the AUV software stack is d
 * Assign take home planner tutorial
 #### October 31st: Fourth work session (may be quick because Halloween?)
 * Go over planner tutorial and answer any questions
-* Assign first tasks
 * GOAL: By halloween all members are set up and at least halfway through tutorials
