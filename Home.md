@@ -2,6 +2,8 @@
 
 Navigate to any of the pages on the right to learn about specific aspects of the codebase.
 
+If you have any feedback for us let us know in [this anonymous form](https://forms.gle/o3oMs8npCrEVksmx6).
+
 ## Section Descriptions:
 1. Cheat sheets to remind you of the basics of Git, Bash, and ROS, as well as set up your environment
 2. Rules to follow when contributing to the repository
