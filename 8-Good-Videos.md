@@ -1,3 +1,9 @@
+# ROS
+
+* [ROS nodes and topics](https://www.youtube.com/watch?v=XowX34zg2xw)
+* [ROS Launch](https://www.youtube.com/watch?v=dq46nZOgvXE)
+* [ROS Packages](https://www.youtube.com/watch?v=xHh6kd5aQxA)
+
 # State estimation
 
 # Controls
