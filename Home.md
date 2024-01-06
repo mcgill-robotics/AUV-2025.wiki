@@ -21,8 +21,6 @@ If you have any feedback for us let us know in [this anonymous form](https://for
 * Anthony Tan
 #### Returning Members
 * Felipe Potenza
-* Ayoub Sabri
-* Avery Straumann
 
 ## High Level Software Architecture
 ![system_architecture_auv drawio](https://github.com/mcgill-robotics/AUV-2024/assets/83185972/900457d4-4269-4269-b208-6a66bb34dda1)
