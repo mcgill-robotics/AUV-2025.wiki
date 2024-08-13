@@ -17,9 +17,11 @@ If you have any feedback for us let us know in [this anonymous form](https://for
 * Ben Hepditch
 * Elie Abdo
 #### Leads
-* Antoine Dangeard
+* Raina Hu
+* Madj Boulos 
+### Advisors
 * Anthony Tan
-#### Returning Members
+* Antoine Dangeard
 * Felipe Potenza
 
 ## High Level Software Architecture
