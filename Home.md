@@ -14,8 +14,8 @@ If you have any feedback for us let us know in [this anonymous form](https://for
 
 ## Software Team
 ### Project Managers
-* Ben Hepditch
-* Elie Abdo
+* Celina Belleville
+* Barry Zhang
 ### Leads
 * Raina Hu
 * Madj Boulos 
