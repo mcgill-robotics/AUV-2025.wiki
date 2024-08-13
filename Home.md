@@ -13,10 +13,10 @@ If you have any feedback for us let us know in [this anonymous form](https://for
 
 
 ## Software Team
-#### Project Managers
+### Project Managers
 * Ben Hepditch
 * Elie Abdo
-#### Leads
+### Leads
 * Raina Hu
 * Madj Boulos 
 ### Advisors
