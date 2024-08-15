@@ -5,6 +5,7 @@ This page of the Wiki is meant for non-software members who wish to learn more a
 - [ROS](#ros)
 - [Simulation](#simulation)
 - [Pooltests](#pooltests)
+- [Commands for Pooltests](#commandsforpooltests)
 - [Code](#code)
 
 
@@ -53,5 +54,40 @@ If you’re part of the electrical team: We can do the same, assisting with anyt
 
 ## Summary
 If you are part of this team, there are boring things you have to do. It's part of the job. It's part of any job. If you understand this, don't be brain rot and turn this into something useful. Try to learn something about the other subteams' work. From personal experience, even a rough understanding of how other subteams operate can be incredibly beneficial for your career.
+
+# Commands for Pooltests
+The following is the sequence of commands to run during a pooltest. Note that '#' represent a comment and not a command:
+```
+# Connected to wifi, go to AUV folder
+git status
+# If git status says that you are on noetic branch, then skip the next command
+git checkout noetic
+# Update the AUV repository
+git pull
+# After plugin-in the router, connect to the AUV network
+ssh jetson@192.168.0.105
+# If it times out, then the router is not plugged-in correctly or the jetson is not turned on
+# If if doesn't time out, it will ask for a password
+jetson
+# Now you are connected to the jetson
+# To check if any docker containers are running
+docker ps
+# If there aren't any docker containers
+docker compose up
+# On a new terminal window, ssh into jetson again.
+# This time, if you run docker ps on the new window, you will see a container.
+# If the first docker ps returns a container, then skip the previous steps and continue from here.
+# The name of the container should be used in the following command
+docker exec -it [name of the container] bash
+# To run dry test
+roslaunch propulsion drytest.launch
+# To run sensors status
+roslaunch sensors sensors.launch
+# If there is a problem with one of the sensors, make sure that the jetson can see them by running.
+ls /dev/[name_of_sensor]*
+# If it can't find, check /dev/tty* and see if it's there.
+# If it is, then run the udev rules script in /AUV-2024/Docker/jetson.
+# If it isn't, then it's an electrical problem.
+```
 
 # Code
