@@ -4,6 +4,8 @@ This page of the Wiki is meant for non-software members who wish to learn more a
 - [Docker](#docker)
 - [ROS](#ros)
 - [Simulation](#simulation)
+- [Pooltests](#pooltests)
+- [Code](#code)
 
 
 # Docker
@@ -30,3 +32,26 @@ Unity has a specific tool for robotics that enables us to connect our simulation
 For example, suppose we want our robot to move to a specific position. In the simulation, the robot's current position is sent from Unity to our ROS code. ROS then calculates how much effort the thrusters need to apply to move the robot towards the target position. This command is sent back to Unity, which updates the robot's position in the virtual environment accordingly.
 
 This setup allows us to test whether our code behaves as expected in a controlled, simulated environment. However, it's important to note that our simulation isn’t perfectly realistic. Just because our robot behaves correctly in the simulation doesn’t guarantee it will work the same way in the real world. Still, it’s a valuable step in the development process, giving us confidence that our code is on the right track.
+
+# Pooltests
+Pool tests are more complex because they involve more than just software. This section is crucial for clear and effective communication between subteams during pool test days. Mistakes happen, but when the software team is under pressure, hearing "Why is software taking so long?" or "Are we ready yet?" every few minutes doesn't help. Below, you'll find an explanation of what the software team is actually doing, when things go wrong, how you can assist the software team, and how the software team can support you.
+
+## Before pooltests
+Before bringing the robot to the pool, the software team has a few key responsibilities: running a dry test and checking sensor status. The dry test ensures the thrusters are working correctly, while the sensor check confirms that all sensors are providing accurate readings. These should be the primary focus of the software team. If there is something else, then we are probably messed up. However, there are two exceptions: Docker and sensor drivers. These are complex and require patience from everyone. For example, a single misplaced character in a Docker image can result in a 20-minute delay. If this seems abstract, think of it like designing a complex circuit board or fabricating a critical new part—it takes time, and rushing it usually makes things worse.
+
+## How can you help?
+On pool test days, there's a natural order in which subteams work on the AUV. Mechanical is usually first, ensuring all parts are properly installed and leak-proof. Next, electrical organizes the cables inside the hull. Finally, software gets involved. The sequence isn’t an issue, but not understanding its limitations can be. If mechanical encounters a delay, there's usually enough buffer time. If electrical runs into issues, it's not ideal, but manageable. However, if software encounters a problem, we start losing valuable pool test time.
+
+We fully appreciate the importance of pool tests and understand that it can be frustrating to stand by when issues arise. However, rushing the process does NOT help; it only adds stress and worsens the work environment. If a pool test doesn’t happen, it doesn’t happen. There’s no need to make a tough situation worse. If the software team is struggling for any reason, let’s discuss it later, when emotions aren’t running high.
+
+During the pooltest, there is one important way you can help: just be present. You can bring a book, computer, or anything to prevent you from being bored. We are not mech or electrical. If the robot breaks (electrically or mechanically) or there is a leak, we probably won't know how to fix it. We don't know all the safety procedures. When you come to the pooltest, we know we can rely on you if something goes wrong. So please, just come.
+
+## How can we help?
+If you’re part of the mechanical team: We can carry equipment, hold tools, or fetch items you need—basically, act as an extra pair of hands.
+
+If you’re part of the electrical team: We can do the same, assisting with anything that doesn’t require specialized knowledge.
+
+## Summary
+If you are part of this team, there are boring things you have to do. It's part of the job. It's part of any job. If you understand this, don't be brain rot and turn this into something useful. Try to learn something about the other subteams' work. From personal experience, even a rough understanding of how other subteams operate can be incredibly beneficial for your career.
+
+# Code
