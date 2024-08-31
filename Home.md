@@ -18,7 +18,7 @@ If you have any feedback for us let us know in [this anonymous form](https://for
 * Barry Zhang
 ### Leads
 * Raina Hu
-* Madj Boulos 
+* Majd Khalife 
 ### Advisors
 * Anthony Tan
 * Antoine Dangeard
