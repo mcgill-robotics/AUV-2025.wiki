@@ -1,0 +1,33 @@
+## Sidebar
+
+- [Home](https://github.com/mcgill-robotics/AUV-2025/wiki)
+- [Setup](https://github.com/mcgill-robotics/AUV-2025/wiki/1.-Setup-Instructions)
+  - [Docker](https://github.com/mcgill-robotics/AUV-2025/wiki/7.-Docker)
+  - [Software Overview](https://github.com/mcgill-robotics/AUV-2025/wiki/9.-Introduction-to-Software-for-Non%E2%80%90Software-Members)
+  - [Reference Frames](https://github.com/mcgill-robotics/AUV-2025/wiki/1.4-Reference-Frames)
+  - [Workflow rules](https://github.com/mcgill-robotics/AUV-2025/wiki/2.1-Workflow-Rules)
+  - [Formating Code](https://github.com/mcgill-robotics/AUV-2025/wiki/2.2-Formating-Code)
+  - [Competition Overview](https://github.com/mcgill-robotics/AUV-2025/wiki/5.-Competition-Tasks)
+- Tutorials
+  - [Git](https://github.com/mcgill-robotics/AUV-2025/wiki/4.1-Git-Tutorial)
+  - [ROS](https://github.com/mcgill-robotics/AUV-2025/wiki/4.2-ROS-Tutorial)
+  - [Planner](https://github.com/mcgill-robotics/AUV-2025/wiki/4.3-Planner-Tutorial)
+- Cheat Sheets
+  - [Bash](https://github.com/mcgill-robotics/AUV-2025/wiki/1.1-Bash-Cheat-Sheet)
+  - [Git](https://github.com/mcgill-robotics/AUV-2025/wiki/1.2-Git-Cheat-Sheet)
+  - [ROS](https://github.com/mcgill-robotics/AUV-2025/wiki/1.3-ROS-Cheat-Sheet)
+- Packages
+  - [Propulsion](https://github.com/mcgill-robotics/AUV-2025/wiki/3.1-Propulsion)
+  - [Controls](https://github.com/mcgill-robotics/AUV-2025/wiki/3.2-Controls)
+  - [Sensors](https://github.com/mcgill-robotics/AUV-2025/wiki/3.3-Sensors)
+  - [State Estimation](https://github.com/mcgill-robotics/AUV-2025/wiki/3.4-State-Estimation)
+  - [Planner](https://github.com/mcgill-robotics/AUV-2025/wiki/3.5-Planner)
+  - [Vision](https://github.com/mcgill-robotics/AUV-2025/wiki/3.6-Vision)
+  - [Unity Simulation](https://github.com/mcgill-robotics/AUV-2025/wiki/3.7-Unity-Simulation)
+  - [Vision](https://github.com/mcgill-robotics/AUV-2025/wiki/3.8-Bringup)
+  - [Topic Descriptions](https://github.com/mcgill-robotics/AUV-2025/wiki/3.9-Topic-Descriptions)
+- Fun things
+  - [Lectures](https://github.com/mcgill-robotics/AUV-2025/wiki/6.1-Lectures)
+  - [Good videos](https://github.com/mcgill-robotics/AUV-2025/wiki/6.2-Good-Videos)
+  - [Wisdom](https://github.com/mcgill-robotics/AUV-2025/wiki/8.-Advice-from-past-leads)
+  - [Old Gazebo Sim](https://github.com/mcgill-robotics/AUV-2025/wiki/3.7.1-Gazebo-Simulation-(Old))
