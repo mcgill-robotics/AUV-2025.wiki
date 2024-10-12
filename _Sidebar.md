@@ -16,6 +16,7 @@
   - [Bash](https://github.com/mcgill-robotics/AUV-2025/wiki/1.1-Bash-Cheat-Sheet)
   - [Git](https://github.com/mcgill-robotics/AUV-2025/wiki/1.2-Git-Cheat-Sheet)
   - [ROS](https://github.com/mcgill-robotics/AUV-2025/wiki/1.3-ROS-Cheat-Sheet)
+  - [Docker] (https://github.com/mcgill-robotics/AUV-2025/wiki/Docker)
 - Packages
   - [Propulsion](https://github.com/mcgill-robotics/AUV-2025/wiki/3.1-Propulsion)
   - [Controls](https://github.com/mcgill-robotics/AUV-2025/wiki/3.2-Controls)
