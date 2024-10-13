@@ -12,7 +12,7 @@ Dockerhub is a website where people can share and download containers. A good wa
 
 ### What does the `docker compose` command do?
 
-Docker compose allows us to define multi container Docker applications using a single .yml file.
+Docker compose allows us to define multi container Docker applications using a single .yml file. <br>
  -`docker compose up`: Will start the containers defined in the compose.yml file.
  -`docker compose down`: Stops and removes containers defined in the compose.yml file.
 
