@@ -28,7 +28,7 @@ The formula is given by:
 
 Where: <br>
 * K_i represents the integral gain constant
-* e(tao) sums the error from the start (t=0) to current time t.
+* e(t) sums the error from the start (t=0) to current time t.
 
 Now conceptually this makes sense, as an integral is just a sum.
 If there is a persistent small error over time, the I term will increase the correction to drive the error to zero.
