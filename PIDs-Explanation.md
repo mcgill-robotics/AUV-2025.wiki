@@ -1,4 +1,4 @@
-PID stands for Proportional, Integral, and Derivative. A complicated-sounding combination of words that aren’t actually too bad once you look into it. This tutorial will teach you the basics of each controller and their role in adjusting the system’s output to reach a desired goal by minimizing the error between the current state and the target.
+PID stands for Proportional, Integral, and Derivative.<br> A complicated-sounding combination of words that aren’t actually too bad once you look into it. This tutorial will teach you the basics of each controller and their role in adjusting the system’s output to reach a desired goal by minimizing the error between the current state and the target.
 
 ## The P term
 
