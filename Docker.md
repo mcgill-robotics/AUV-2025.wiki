@@ -2,6 +2,17 @@
 
 Docker is a tool that allows developers to package applications as well as their dependencies into containers. This container can run anywhere, and on any device, ensuring that the image behaves the same regardless of what OS it is being run on. This is especially useful so that we don't get the "it works on my computer, so it should work on yours" excuse.
 
+## How to install Docker
+
+### Mac/Windows
+
+Install Docker Desktop [here](https://www.docker.com/products/docker-desktop/). Make sure you have the Docker Desktop app running when you want to use Docker.
+
+### Ubuntu
+
+`sudo apt install docker.io`
+<br>
+
 ## Docker images vs Docker containers
 
 Think of Docker images as a blueprint and containers as the objects created using that blueprint. The image includes all the instructions, code, and dependencies, while the container is a running instance of that image.
