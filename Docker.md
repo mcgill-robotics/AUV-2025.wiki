@@ -21,7 +21,7 @@ Think of Docker images as a blueprint and containers as the objects created usin
 
 Dockerhub is a website where people can share and download containers. A good way to think about it would be as an App Store - but for Docker images.
 
-## What does the `docker compose` command do?
+## What does the docker compose command do?
 
 Docker compose allows us to define multi container Docker applications using a single .yml file. <br>
  -`docker compose up`: Will start the containers defined in the compose.yml file.<br>
