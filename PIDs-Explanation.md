@@ -14,8 +14,9 @@ If the error e(t) is too large, that would mean that that the P component would 
 Effect of increasing and reducing P on AUVs movements:
 
 Increasing K_p: 
-* Makes the system respond more aggressively to errors, but it can cause overshooting or oscillations if it’s too high.
-<br>
+* Makes the system respond more aggressively to errors, but it can cause overshooting or oscillations if it’s too high. <br>
+
+
 Decreasing K_p: 
 * Slows down the system’s response to errors, but it might not be fast enough to correct the error in time, leading to a slower system.
 
@@ -35,8 +36,8 @@ If there is a persistent small error over time, the I term will increase the cor
 Effect of increasing and reducing I on AUVs movements:
 
 Increasing K_I : 
-* Helps eliminate steady-state error faster but can lead to overshooting if it builds up too much correction. <br>
-
+* Helps eliminate steady-state error faster but can lead to overshooting if it builds up too much correction.
+<br>
 Decreasing K_I:
 * Slows the elimination of steady-state error, and the system may struggle to fully correct itself.
 
