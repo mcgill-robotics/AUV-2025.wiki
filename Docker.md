@@ -1,3 +1,5 @@
+
+***
 ### What is Docker? 
 
 Docker is a tool that allows developers to package applications as well as their dependencies into containers. This container can run anywhere, and on any device, ensuring that the image behaves the same regardless of what OS it is being run on. This is especially useful so that we don't get the "it works on my computer, so it should work on yours" excuse.
@@ -32,8 +34,12 @@ Example: Example: `docker exec -it <container_name> bash` opens a bash shell ins
 
 `docker kill` forcefully stops a running container by sending a SIGKILL signal. It can be used when you need to stop a misbehaving container quickly.<br>
 Example: ‘docker kill my_container’
+***
+
 
 ## Docker commit
+***
+
 
 'docker commit' creates a new image from a container's current state. It's useful when you want to save changes made inside a container.<br>
 Example: ‘docker commit my_container my_image’
@@ -76,3 +82,6 @@ docker buildx build --platform linux/amd64,linux/arm64 -t mcgillrobotics/auv_202
 (replace <image_type> with tag(eg: base or poolside)
 
 Now just repeat the process by navigating to the different Dockerfiles inside the Docker directory, pulling the latest images, and repeating step 4 by changing the <image_type>
+***
+
+***
