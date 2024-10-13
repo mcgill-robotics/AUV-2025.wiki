@@ -24,9 +24,9 @@ Example: `docker run hello-world`
 
 ### Docker exec
 
-docker exec allows you to run commands inside a running container. Example:
+`docker exec` allows you to run commands inside a running container. This means that you can only run this command if the container is already running(which can be done by using `docker run`)
 
-Example: `docker exec -it <container_name> bash` opens a bash shell inside the running container.
+Example: Example: `docker exec -it <container_name> bash` opens a bash shell inside the running container.
 
 ### Docker kill
 
@@ -49,7 +49,6 @@ Example: `docker push username/image_name:tag`
 Over time, Docker keeps unused containers, images, and other data. To clean up and free space, you can use Docker prune.
 
 `docker system prune`
-
 
 ### Docker multi architecture build guide
 This guide will walk you through the steps to ensure your Docker images are compatible across multiple platforms(arm64 and amd64 machines)
