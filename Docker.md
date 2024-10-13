@@ -24,29 +24,29 @@ Example: `docker run hello-world`
 
 ### Docker exec
 
-`docker exec` allows you to run commands inside a running container. This means that you can only run this command if the container is already running(which can be done by using `docker run`)
+`docker exec` allows you to run commands inside a running container. This means that you can only run this command if the container is already running(which can be done by using `docker run`)<br>
 
 Example: Example: `docker exec -it <container_name> bash` opens a bash shell inside the running container.
 
 ### Docker kill
 
-`docker kill` forcefully stops a running container by sending a SIGKILL signal. It can be used when you need to stop a misbehaving container quickly.
+`docker kill` forcefully stops a running container by sending a SIGKILL signal. It can be used when you need to stop a misbehaving container quickly.<br>
 Example: ‘docker kill my_container’
 
 ## Docker commit
 
-'docker commit' creates a new image from a container's current state. It's useful when you want to save changes made inside a container.
+'docker commit' creates a new image from a container's current state. It's useful when you want to save changes made inside a container.<br>
 Example: ‘docker commit my_container my_image’
 
 ### Docker push
 
-`docker push` allows you to upload your image to Dockerhub.
+`docker push` allows you to upload your image to Dockerhub. <br>
 
 Example: `docker push username/image_name:tag`
 
 ### Docker Prune:
 
-Over time, Docker keeps unused containers, images, and other data. To clean up and free space, you can use Docker prune.
+Over time, Docker keeps unused containers, images, and other data. To clean up and free space, you can use Docker prune. <br>
 
 `docker system prune`
 
