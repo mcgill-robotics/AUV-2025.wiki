@@ -12,6 +12,7 @@
   - [Git](https://github.com/mcgill-robotics/AUV-2025/wiki/4.1-Git-Tutorial)
   - [ROS](https://github.com/mcgill-robotics/AUV-2025/wiki/4.2-ROS-Tutorial)
   - [Planner](https://github.com/mcgill-robotics/AUV-2025/wiki/4.3-Planner-Tutorial)
+  - [PIDs](https://github.com/mcgill-robotics/AUV-2025/wiki/PIDs-Explanation)
 - Cheat Sheets
   - [Bash](https://github.com/mcgill-robotics/AUV-2025/wiki/1.1-Bash-Cheat-Sheet)
   - [Git](https://github.com/mcgill-robotics/AUV-2025/wiki/1.2-Git-Cheat-Sheet)
