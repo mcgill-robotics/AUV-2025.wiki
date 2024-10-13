@@ -58,7 +58,7 @@ The D term acts as a damping force that smooths the system’s response. It slow
 
 
 ## Combining P, I, and D:
-The overall control output at any given time is the sum of the P, I, and D contributions:
+The overall control output at any given time is the sum of the P, I, and D contributions:<br>
 Control Output = P_output + I_output + D_output
 
 By adjusting each of the three components, we can fine tune our controller to receive the perfect balance between stability and responsiveness. 
