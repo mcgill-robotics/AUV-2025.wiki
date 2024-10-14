@@ -36,8 +36,8 @@ If there is a persistent small error over time, the I term will increase the cor
 Effect of increasing and reducing I on AUVs movements:
 
 Increasing K_I : 
-* Helps eliminate steady-state error faster but can lead to overshooting if it builds up too much correction.
-<br>
+* Helps eliminate steady-state error faster but can lead to overshooting if it builds up too much correction. <br>
+
 Decreasing K_I:
 * Slows the elimination of steady-state error, and the system may struggle to fully correct itself.
 
@@ -52,11 +52,11 @@ Where: <br>
 * K_d is the derivative gain constant
 * d/dt (e(t)) represents the rate of change of the error
 
-Where K_d is the derivative gain constant, and the derivative of the error measures how the error is changing.
-The D term smooths out the response and helps prevent overshooting or oscillations by slowing down the system when the error changes rapidly.
+Effect of increasing D term:
+* Increasing the D term in a PID controller makes the AUV's movements more stable by reducing overshoot and dampening rapid changes in error, but too much can slow down responsiveness.
 
-The D term acts as a damping force that smooths the system’s response. It slows down the correction if the error is changing rapidly, preventing overshoot and keeping the system more stable. <br>
-
+Effect of decreasing D term
+* Decreasing the D term allows faster response but can lead to oscillations and instability.
 
 ## Combining P, I, and D:
 The overall control output at any given time is the sum of the P, I, and D contributions:<br>
