@@ -42,7 +42,7 @@ Example: Example: `docker exec -it <container_name> bash` opens a bash shell ins
 ## Docker kill
 
 `docker kill` forcefully stops a running container by sending a SIGKILL signal. It can be used when you need to stop a misbehaving container quickly.<br>
-Example: ‘docker kill my_container’
+Example: `docker kill my_container`
 
 ## Docker commit
 
