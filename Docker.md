@@ -46,7 +46,7 @@ Example: `docker kill my_container`
 
 ## Docker commit
 
-'docker commit' creates a new image from a container's current state. It's useful when you want to save changes made inside a container.<br>
+`docker commit` creates a new image from a container's current state. It's useful when you want to save changes made inside a container.<br>
 Example: `docker commit my_container my_image`
 
 ## Docker push
