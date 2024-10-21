@@ -70,19 +70,19 @@ docker pull mcgillrobotics/auv_2024:<image_type>
 Next, make sure you have the buildx command installed (*) docker buildx version
 If its not installed, install it using brew(for macOS)
 
-brew install docker-buildx
+`brew install docker-buildx`
 
 Then run (*) again to ensure that buildx is properly installed.
 
 To create multi-platform images, you need to create a new buildx builder. docker buildx create --name multi_architecture_builder --use
 Ensure it's running correctly by listing all your active containers.
 
-docker ps -a
+`docker ps -a`
 
 Then go ahead and pull the latest image again to make sure everything is up to date docker pull mcgillrobotics/auv_2024:<image_type>
 
 Now, navigate to the directory where the Dockerfile is located, and run the following command to push build and push the image for both amd64 and arm64
-docker buildx build --platform linux/amd64,linux/arm64 -t mcgillrobotics/auv_2024:<image_type> --push .
+`docker buildx build --platform linux/amd64,linux/arm64 -t mcgillrobotics/auv_2024:<image_type> --push .`
 
 (replace <image_type> with tag(eg: base or poolside)
 
