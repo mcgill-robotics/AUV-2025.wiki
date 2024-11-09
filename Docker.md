@@ -66,7 +66,7 @@ This guide will walk you through the steps to ensure your Docker images are comp
 
 Before proceeding, make sure you're working with the latest version of the image by pulling it from Docker Hub. <br>
 Replace <image_type> with the appropriate tag
-`docker pull mcgillrobotics/auv_2024:<image_type>`
+`docker pull mcgillrobotics/auv_2025:<image_type>`
 
 Next, make sure you have the buildx command installed by running <br>
 (*)`docker buildx version` <br>
@@ -80,9 +80,9 @@ To create multi-platform images, you need to create a new buildx builder. <br>
 `docker buildx create --name multi_architecture_builder --use` <br>
 Ensure it's running correctly by listing all your active containers:`docker buildx ls`
 
-Then go ahead and pull the latest image again to make sure everything is up to date: `docker pull mcgillrobotics/auv_2024:<image_type>`
+Then go ahead and pull the latest image again to make sure everything is up to date: `docker pull mcgillrobotics/auv_2025:<image_type>`
 
 Now, navigate to the directory where the Dockerfile is located, and run the following command to push build and push the image for both amd64 and arm64
-`docker buildx build --platform linux/amd64,linux/arm64 -t mcgillrobotics/auv_2024:<image_type> --push .`
+`docker buildx build --platform linux/amd64,linux/arm64 -t mcgillrobotics/auv_2025:<image_type> --push .`
 
 Now just repeat the process by navigating to the different Dockerfiles inside the Docker directory, pulling the latest images, and repeating step 4 by changing the <image_type>
