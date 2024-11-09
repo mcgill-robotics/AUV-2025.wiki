@@ -78,7 +78,7 @@ Then run (*) again to ensure that buildx is properly installed.
 
 To create multi-platform images, you need to create a new buildx builder. <br>
 `docker buildx create --name multi_architecture_builder --use` <br>
-Ensure it's running correctly by listing all your active containers:`docker ps -a`
+Ensure it's running correctly by listing all your active containers:`docker buildx ls`
 
 Then go ahead and pull the latest image again to make sure everything is up to date: `docker pull mcgillrobotics/auv_2024:<image_type>`
 
