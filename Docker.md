@@ -64,22 +64,21 @@ Over time, Docker keeps unused containers, images, and other data. To clean up a
 ## Docker multi architecture build guide
 This guide will walk you through the steps to ensure your Docker images are compatible across multiple platforms(arm64 and amd64 machines)
 
-Before proceeding, make sure you're working with the latest version of the image by pulling it from Docker Hub. 
+Before proceeding, make sure you're working with the latest version of the image by pulling it from Docker Hub. <br>
 Replace <image_type> with the appropriate tag
 `docker pull mcgillrobotics/auv_2024:<image_type>`
 
-Next, make sure you have the buildx command installed by running
-(*)`docker buildx version`
+Next, make sure you have the buildx command installed by running <br>
+(*)`docker buildx version` <br>
 If its not installed, install it using brew(for macOS)
 
 `brew install docker-buildx`
 
 Then run (*) again to ensure that buildx is properly installed.
 
-To create multi-platform images, you need to create a new buildx builder. 
-`docker buildx create --name multi_architecture_builder --use`
-Ensure it's running correctly by listing all your active containers.
-`docker ps -a`
+To create multi-platform images, you need to create a new buildx builder. <br>
+`docker buildx create --name multi_architecture_builder --use` <br>
+Ensure it's running correctly by listing all your active containers:`docker ps -a`
 
 Then go ahead and pull the latest image again to make sure everything is up to date: `docker pull mcgillrobotics/auv_2024:<image_type>`
 
