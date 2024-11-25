@@ -1,6 +1,7 @@
 ## Sidebar
 
 - [Home](https://github.com/mcgill-robotics/AUV-2025/wiki)
+- [Pooltest](https://github.com/mcgill-robotics/AUV-2025/wiki/Pooltest)
 - [Setup](https://github.com/mcgill-robotics/AUV-2025/wiki/1.-Setup-Instructions)
   - [Docker](https://github.com/mcgill-robotics/AUV-2025/wiki/7.-Docker)
   - [Software Overview](https://github.com/mcgill-robotics/AUV-2025/wiki/9.-Introduction-to-Software-for-Non%E2%80%90Software-Members)
