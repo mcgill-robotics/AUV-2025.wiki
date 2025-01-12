@@ -27,7 +27,7 @@
   - [Planner](https://github.com/mcgill-robotics/AUV-2025/wiki/3.5-Planner)
   - [Vision](https://github.com/mcgill-robotics/AUV-2025/wiki/3.6-Vision)
   - [Unity Simulation](https://github.com/mcgill-robotics/AUV-2025/wiki/3.7-Unity-Simulation)
-  - [Vision](https://github.com/mcgill-robotics/AUV-2025/wiki/3.8-Bringup)
+  - [Bringup](https://github.com/mcgill-robotics/AUV-2025/wiki/3.8-Bringup)
   - [Topic Descriptions](https://github.com/mcgill-robotics/AUV-2025/wiki/3.9-Topic-Descriptions)
 - Fun things
   - [Lectures](https://github.com/mcgill-robotics/AUV-2025/wiki/6.1-Lectures)
