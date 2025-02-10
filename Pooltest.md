@@ -20,6 +20,10 @@
 * Be careful to keep the lid flat while lifting & have someone watching for drips
 * Inspect for leaks
 
+
+### Troubleshooting
+If you encounter the error "Connection refused" when ssh-ing into the jetson, it could be due to the wrong IP address. Run `ifconfig` on the jetson and look for the IP that starts with 192.168... Try ssh using this address.
+
 ### Software Commands for Drytest
 ```# Connected to wifi, go to AUV folder.
 git status
@@ -54,6 +58,3 @@ ls /dev/[name_of_sensor]*
 # If it is, then run the udev rules script in /AUV-2024/Docker/jetson.
 ./generate_udev_rules.sh
 # If it isn't, then it's an electrical problem.```
-
-### Troubleshooting
-If you encounter the error "Connection refused" when ssh-ing into the jetson, it could be due to the wrong IP address. Run `ifconfig` on the jetson and look for the IP that starts with 192.168... Try ssh using this address.
