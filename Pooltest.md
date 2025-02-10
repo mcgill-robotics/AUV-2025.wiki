@@ -55,4 +55,5 @@ ls /dev/[name_of_sensor]*
 ./generate_udev_rules.sh
 # If it isn't, then it's an electrical problem.```
 
+### Troubleshooting
 If you encounter the error "Connection refused" when ssh-ing into the jetson, it could be due to the wrong IP address. Run `ifconfig` on the jetson and look for the IP that starts with 192.168... Try ssh using this address.
