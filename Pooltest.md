@@ -12,6 +12,7 @@
 
 ### Anti-leak procedure: 
 * Be careful sealing the lid
+* Close the latches in opposite pairs such that the pressure on the o-ring remains even
 * Use gloves to apply the o-ring grease.
 * Submerge the AUV (power off) and be really alert checking for bubbles (especially around the lid - corners in particular).
 ** If there are no bubbles, move it around a bit
