@@ -20,10 +20,6 @@
 * Be careful to keep the lid flat while lifting & have someone watching for drips
 * Inspect for leaks
 
-
-### Troubleshooting
-If you encounter the error "Connection refused" when ssh-ing into the jetson, it could be due to the wrong IP address. Run `ifconfig` on the jetson and look for the IP that starts with 192.168... Try ssh using this address.
-
 ### Software Commands for Drytest
 ```# Connected to wifi, go to AUV folder.
 git status
@@ -32,7 +28,7 @@ git checkout noetic
 # Update the AUV repository.
 git pull
 # After plugging in the router, connect to the AUV network through your computer Wifi configurations.
-# Now you can connect to the jetson (might also need to try 192.168.0.101 or 192.168.0.102)
+# Now you can connect to the jetson (might also need to try 192.168.0.101 or 192.168.0.102...)
 ssh jetson@192.168.0.105
 # If it times out, then the router is not plugged in correctly or the jetson is not turned on.
 # If it doesn't time out, it will ask for a password.
@@ -55,6 +51,10 @@ roslaunch sensors sensors.launch
 # If there is a problem with one of the sensors, make sure that the jetson can see them by running.
 ls /dev/[name_of_sensor]*
 # If it can't find, check /dev/tty* and see if it's there.
-# If it is, then run the udev rules script in /AUV-2024/Docker/jetson.
+# If it is, then run the udev rules script in /AUV-2025/Docker/jetson.
 ./generate_udev_rules.sh
-# If it isn't, then it's an electrical problem.```
+# If it isn't, then it's an electrical problem.
+```
+
+### Troubleshooting
+If you encounter the error "Connection refused" when ssh-ing into the jetson, it could be due to the wrong IP address. Run `ifconfig` on the jetson and look for the IP that starts with 192.168... Try ssh using this address.
