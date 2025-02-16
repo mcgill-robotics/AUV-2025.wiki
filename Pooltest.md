@@ -9,6 +9,9 @@
 - [ ] Charger for the batteries
 - [ ] Towels (for human and Dougie)
 - [ ] O-ring grease
+- [ ] electrical tape
+- [ ] Gopro
+- [ ] Props
 
 ### Anti-leak procedure: 
 * Be careful sealing the lid
