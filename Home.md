@@ -15,14 +15,14 @@ If you have any feedback for us let us know in [this anonymous form](https://for
 ## Software Team
 ### Project Managers
 * Celina Belleville
-* Barry Zhang
+
 ### Leads
 * Raina Hu
 * Majd Khalife 
 ### Senior Members
 * Albert Wang
 * Nathaniel Factor
-* Gülce Apaydin
+
 ### Advisors
 * Anthony Tan
 * Antoine Dangeard
